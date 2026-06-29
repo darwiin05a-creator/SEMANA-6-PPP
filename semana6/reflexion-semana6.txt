@@ -1,0 +1,8 @@
+En esta actividad aprendí que el formato JSON sirve para enviar y recibir información de forma organizada.
+También entendí cómo usar Express para crear una API que reciba datos de los usuarios.
+Esto permite registrar solicitudes o reportes de una manera rápida y clara.
+Además, estas herramientas ayudan a mejorar la comunicación entre los ciudadanos y las instituciones.
+Aprendí a crear rutas POST para recibir información.
+También aprendí a responder con datos en formato JSON.
+Estos conocimientos son útiles para desarrollar aplicaciones modernas.
+Además, ayudan a mejorar los servicios digitales para la comunidad.
